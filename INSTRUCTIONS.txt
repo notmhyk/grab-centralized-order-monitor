@@ -1,0 +1,55 @@
+======================================================================
+  Centralized Order System (Setup Edition)
+  Step 1: Multi-Store Profile Setup & Authentication
+======================================================================
+
+QUICK START (100% Standalone - Portable Python & Browser Bundled):
+----------------------------------------------------------------------
+1. Double-click "start.bat".
+   - Python runtime and the browser engine are pre-bundled.
+   - Runs out of the box with zero installations.
+
+TRANSFERRING TO ANOTHER PC (e.g. KITCHEN PC):
+----------------------------------------------------------------------
+* Option A (Recommended - Instant & 100% Offline):
+  - Copy this ENTIRE "Centralized Order System Setup" folder to a USB drive
+    or network share.
+  - Paste it onto the Kitchen PC (e.g. on Desktop).
+  - Double-click "start.bat".
+  - It runs instantly within ~2 seconds without needing internet or Python!
+
+* Option B (Fresh Setup / Clean Transfer):
+  - If you copy the folder without the binary folders, or if the destination
+    PC doesn't have Python or requirements:
+  - Just double-click "start.bat".
+  - The system automatically detects missing components, downloads a
+    self-contained portable Python runtime, installs the required packages,
+    and sets up the browser engine with a live progress bar!
+  - Once finished, it starts the application automatically.
+
+2. Creating / Setting Up Store Profiles:
+   - On the Dashboard (Left Window, http://127.0.0.1:8767), click the
+     "+ Setup Stores" button.
+   - Enter the desired number of stores (e.g. 10, 20, 30, etc.).
+   - Check "Load Grab Merchant Login for all tabs" and click "Create & Launch Stores".
+   - The system displays a loading indicator while it creates isolated
+     Firefox container profiles for each store and sets up the session.
+
+3. Logging Into Store Accounts:
+   - Window 2 (Right Window) will automatically open with all store tabs
+     loading the Grab Merchant login page.
+   - Manually log into each store account in its respective tab.
+   - As each store logs in, the Grab Store Bridge extension automatically
+     detects the real store name, syncs it to the Dashboard, and saves
+     it permanently into config/stores.json.
+   - Each container keeps its login cookies and session isolated and saved
+     automatically.
+
+4. Real-Time Order Monitoring Features:
+   - Live order reflection 1-to-1 without duplicates.
+   - Loud Grab ringtone triggers on incoming order tickets.
+   - Absent preparing order auto-resolution or manual "Done" button.
+   - Tab presence and disconnection detection.
+   - "Side-by-Side" button neatly docks Dashboard (Left) and Stores (Right).
+   - Keep the black console window open while the monitor is running.
+======================================================================

@@ -1,0 +1,55 @@
+{
+  "manifest_version": 2,
+  "name": "Centralized Grab Store Bridge",
+  "version": "2.26",
+  "description": "Bridges 35 isolated Grab Merchant container tabs to the Centralized Order Dashboard in 1 browser window.",
+  "permissions": [
+    "contextualIdentities",
+    "cookies",
+    "tabs",
+    "http://127.0.0.1:8767/*",
+    "http://localhost:8767/*",
+    "https://*.grab.com/*",
+    "https://weblogin.grab.com/*",
+    "https://accounts.grab.com/*",
+    "https://merchant.grab.com/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.grab.com/*",
+        "https://weblogin.grab.com/*",
+        "https://accounts.grab.com/*",
+        "https://merchant.grab.com/*"
+      ],
+      "js": [
+        "content_grab.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "http://127.0.0.1:8767/*",
+        "http://localhost:8767/*"
+      ],
+      "js": [
+        "content_dashboard.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_action": {
+    "default_title": "Grab Store Bridge (35 Stores)",
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "grab-store-bridge@airkitchen.local"
+    }
+  }
+}

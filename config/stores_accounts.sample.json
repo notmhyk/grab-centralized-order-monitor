@@ -1,0 +1,252 @@
+{
+  "total_stores": 35,
+  "portal_url": "https://merchant.grab.com/portal",
+  "default_password": "",
+  "stores": [
+    {
+      "id": 1,
+      "name": "Store 01",
+      "email": "store01@example.com",
+      "username": "store01",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 2,
+      "name": "Store 02",
+      "email": "store02@example.com",
+      "username": "store02",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 3,
+      "name": "Store 03",
+      "email": "store03@example.com",
+      "username": "store03",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 4,
+      "name": "Store 04",
+      "email": "store04@example.com",
+      "username": "store04",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 5,
+      "name": "Store 05",
+      "email": "store05@example.com",
+      "username": "store05",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 6,
+      "name": "Store 06",
+      "email": "store06@example.com",
+      "username": "store06",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 7,
+      "name": "Store 07",
+      "email": "store07@example.com",
+      "username": "store07",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 8,
+      "name": "Store 08",
+      "email": "store08@example.com",
+      "username": "store08",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 9,
+      "name": "Store 09",
+      "email": "store09@example.com",
+      "username": "store09",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 10,
+      "name": "Store 10",
+      "email": "store10@example.com",
+      "username": "store10",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 11,
+      "name": "Store 11",
+      "email": "store11@example.com",
+      "username": "store11",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 12,
+      "name": "Store 12",
+      "email": "store12@example.com",
+      "username": "store12",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 13,
+      "name": "Store 13",
+      "email": "store13@example.com",
+      "username": "store13",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 14,
+      "name": "Store 14",
+      "email": "store14@example.com",
+      "username": "store14",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 15,
+      "name": "Store 15",
+      "email": "store15@example.com",
+      "username": "store15",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 16,
+      "name": "Store 16",
+      "email": "store16@example.com",
+      "username": "store16",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 17,
+      "name": "Store 17",
+      "email": "store17@example.com",
+      "username": "store17",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 18,
+      "name": "Store 18",
+      "email": "store18@example.com",
+      "username": "store18",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 19,
+      "name": "Store 19",
+      "email": "store19@example.com",
+      "username": "store19",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 20,
+      "name": "Store 20",
+      "email": "store20@example.com",
+      "username": "store20",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 21,
+      "name": "Store 21",
+      "email": "store21@example.com",
+      "username": "store21",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 22,
+      "name": "Store 22",
+      "email": "store22@example.com",
+      "username": "store22",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 23,
+      "name": "Store 23",
+      "email": "store23@example.com",
+      "username": "store23",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 24,
+      "name": "Store 24",
+      "email": "store24@example.com",
+      "username": "store24",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 25,
+      "name": "Store 25",
+      "email": "store25@example.com",
+      "username": "store25",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 26,
+      "name": "Store 26",
+      "email": "store26@example.com",
+      "username": "store26",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 27,
+      "name": "Store 27",
+      "email": "store27@example.com",
+      "username": "store27",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 28,
+      "name": "Store 28",
+      "email": "store28@example.com",
+      "username": "store28",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 29,
+      "name": "Store 29",
+      "email": "store29@example.com",
+      "username": "store29",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 30,
+      "name": "Store 30",
+      "email": "store30@example.com",
+      "username": "store30",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 31,
+      "name": "Store 31",
+      "email": "store31@example.com",
+      "username": "store31",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 32,
+      "name": "Store 32",
+      "email": "store32@example.com",
+      "username": "store32",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 33,
+      "name": "Store 33",
+      "email": "store33@example.com",
+      "username": "store33",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 34,
+      "name": "Store 34",
+      "email": "store34@example.com",
+      "username": "store34",
+      "status": "Ready for Login"
+    },
+    {
+      "id": 35,
+      "name": "Store 35",
+      "email": "store35@example.com",
+      "username": "store35",
+      "status": "Ready for Login"
+    }
+  ]
+}

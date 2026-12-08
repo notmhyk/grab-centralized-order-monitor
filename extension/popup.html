@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 320px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 16px;
+      margin: 0;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    h2 {
+      font-size: 15px;
+      margin: 0 0 8px 0;
+      color: #00B14F;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .status-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+    .status-val {
+      font-size: 18px;
+      font-weight: 700;
+      color: #3fb950;
+    }
+    .status-desc {
+      font-size: 11px;
+      color: #8b949e;
+      margin-top: 2px;
+    }
+    button {
+      width: 100%;
+      background: #00B14F;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 9px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: background 0.15s;
+    }
+    button:hover {
+      background: #00873d;
+    }
+    .btn-secondary {
+      background: #21262d;
+      color: #c9d1d9;
+      border: 1px solid #30363d;
+    }
+    .btn-secondary:hover {
+      background: #30363d;
+    }
+    .note {
+      font-size: 11px;
+      color: #8b949e;
+      line-height: 1.4;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Grab Store Bridge</h2>
+  <div class="status-card">
+    <div class="status-val" id="connected-count">Ready</div>
+    <div class="status-desc">35 Isolated Store Tabs in 1 Browser Window</div>
+  </div>
+  <button id="open-stores-btn">Open All 35 Store Tabs (1 Window)</button>
+  <button id="open-dash-btn" class="btn-secondary">Open Centralized Dashboard</button>
+  <div class="note">
+    <em>Creates 35 isolated container tabs in 1 browser window. Each store has its own independent login session.</em>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
+

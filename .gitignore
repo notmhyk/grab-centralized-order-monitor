@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Runtime binaries & large engines (installed on target machine via start.bat or playwright)
+python_runtime/
+chromium_engine/
+playwright_browsers/
+
+# Transient local data & sessions
+data/
+sessions/
+config/stores.json
+*.xpi
+github_token.txt
+.last_update.json
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+*.bak
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+
+# Local credentials and store data (never commit)
+config/stores_accounts.json
+config/stores.json
+sessions/
+github_token.txt
